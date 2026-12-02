@@ -187,6 +187,7 @@ Maintained by Anthropic or the MCP organization.
 - [blender-mcp](https://github.com/ahujasid/blender-mcp) — Blender 3D scenes.
 - [unity-mcp](https://github.com/justinpbarnett/unity-mcp) — Unity editor automation.
 - [spotify-mcp](https://github.com/varunneal/spotify-mcp) — Playback and playlists.
+- [ViralForge](https://github.com/fendouai/ViralForge) — Analyze local video structure and export editable VFML projects through stdio MCP.
 
 ---
 
