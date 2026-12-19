@@ -101,6 +101,7 @@ Maintained by Anthropic or the MCP organization.
 - [npm-mcp](https://github.com/erithwik/mcp-npm) — Package metadata, downloads.
 - [code-runner-mcp](https://github.com/formulahendry/mcp-server-code-runner) — Multi-language code execution.
 - [vscode-mcp-server](https://github.com/block/vscode-mcp) — VS Code editor integration.
+- [plugmcp-mcp](https://github.com/plugmcp-ai/plugmcp-mcp) — Searches MCP servers and agent skills, compares servers, and returns the install config for the client.
 
 ---
 
