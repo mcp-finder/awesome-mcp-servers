@@ -167,6 +167,7 @@ Maintained by Anthropic or the MCP organization.
 - [hugging-face-mcp](https://github.com/shreyaskarnik/huggingface-mcp-server) — Models, datasets, inference.
 - [elevenlabs-mcp](https://github.com/elevenlabs/elevenlabs-mcp) — Text-to-speech.
 - [openrouter-mcp](https://github.com/heltonteixeira/openrouter-mcp) — Multi-model gateway.
+- [SealedIn MCP](https://github.com/sealedin/sealedin.github.io/tree/main/mcp) — Discover models, prices and documentation for a privacy-focused AI router without registration, including uncensored models and abliterated routes.
 
 ---
 
