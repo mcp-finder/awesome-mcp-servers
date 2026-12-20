@@ -137,6 +137,7 @@ Maintained by Anthropic or the MCP organization.
 - [calendar-mcp](https://github.com/Zawad99/Google-Calendar-MCP-Server) — Google Calendar.
 - [apple-notes-mcp](https://github.com/sirmews/apple-notes-mcp) — Apple Notes (macOS).
 - [readwise-mcp](https://github.com/IAmStoxe/readwise-mcp) — Highlights and reading list.
+- [ReMynd](https://remyndai.com) — macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ---
 
