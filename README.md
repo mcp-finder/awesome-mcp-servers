@@ -178,6 +178,7 @@ Maintained by Anthropic or the MCP organization.
 - [coingecko-mcp](https://github.com/coingecko/mcp-server-coingecko) — Crypto market data.
 - [chainstack-mcp](https://github.com/chainstacklabs/mcp-evm-server) — EVM chain RPC.
 - [alphavantage-mcp](https://github.com/calvernaz/alphavantage) — Stock market data.
+- [ZapToll](https://github.com/agrandrey-sys/zaptoll) — Serves stock and crypto prices, SEC filings, company financials and US property, flood and weather data to AI agents, paid per call.
 
 ---
 
