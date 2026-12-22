@@ -131,6 +131,7 @@ Maintained by Anthropic or the MCP organization.
 
 ## Productivity and notes
 
+- [Leadsets](https://github.com/leadsets/leadsets-mcp) — Search B2B contacts and companies, enrich records, verify work emails, and scrape public company pages over remote MCP.
 - [notion-mcp](https://github.com/makenotion/notion-mcp-server) — Notion pages, databases.
 - [obsidian-mcp](https://github.com/MarkusPfundstein/mcp-obsidian) — Obsidian vaults.
 - [todoist-mcp](https://github.com/abhiz123/todoist-mcp-server) — Tasks and projects.
