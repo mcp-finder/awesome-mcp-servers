@@ -146,6 +146,7 @@ Maintained by Anthropic or the MCP organization.
 - [discord-mcp](https://github.com/v-3/discordmcp) — Discord channels and DMs.
 - [telegram-mcp](https://github.com/chigwell/telegram-mcp) — Telegram bots.
 - [gmail-mcp](https://github.com/GongRzhe/Gmail-MCP-Server) — Gmail read/send.
+- [LinkedCamp](https://github.com/LinkedCamp/linkedcamp-mcp) — Builds LinkedIn and email campaigns, triages replies, manages leads, and pulls reports over remote MCP.
 - [whatsapp-mcp](https://github.com/lharries/whatsapp-mcp) — WhatsApp via local bridge.
 
 ---
