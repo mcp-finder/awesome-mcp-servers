@@ -162,6 +162,7 @@ Maintained by Anthropic or the MCP organization.
 
 ## AI, LLM, and embeddings
 
+- [NeoMundi Measurement MCP](https://github.com/neomundi-io/neomundi-measurement-mcp) — Measures AI replies and returns documented signals with their source and availability.
 - [openai-mcp](https://github.com/pierrebrunelle/mcp-server-openai) — OpenAI API passthrough.
 - [replicate-mcp](https://github.com/deepfates/mcp-replicate) — Replicate model runs.
 - [hugging-face-mcp](https://github.com/shreyaskarnik/huggingface-mcp-server) — Models, datasets, inference.
