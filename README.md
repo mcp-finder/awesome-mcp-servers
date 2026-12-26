@@ -200,6 +200,7 @@ Maintained by Anthropic or the MCP organization.
 
 ## E-commerce
 
+- [CargoScope](https://github.com/CargoScope/cargoscope-mcp) — Tracks ocean container arrivals and flags port pickups approaching their last free day.
 - [shopify-mcp](https://github.com/rezapex/shopify-mcp-server) — Products, orders, inventory.
 - [woocommerce-mcp](https://github.com/techspawn/woocommerce-mcp-server) — WordPress shop ops.
 
