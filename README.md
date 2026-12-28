@@ -183,6 +183,7 @@ Maintained by Anthropic or the MCP organization.
 
 ## Design and media
 
+- [APIMaster MCP](https://github.com/apimaster-ai/apimaster-mcp) — List available models, generate storyboard frames and video clips, and check render jobs by ID.
 - [figma-mcp](https://github.com/GLips/Figma-Context-MCP) — Figma file context.
 - [blender-mcp](https://github.com/ahujasid/blender-mcp) — Blender 3D scenes.
 - [unity-mcp](https://github.com/justinpbarnett/unity-mcp) — Unity editor automation.
