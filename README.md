@@ -178,6 +178,7 @@ Maintained by Anthropic or the MCP organization.
 - [coingecko-mcp](https://github.com/coingecko/mcp-server-coingecko) — Crypto market data.
 - [chainstack-mcp](https://github.com/chainstacklabs/mcp-evm-server) — EVM chain RPC.
 - [alphavantage-mcp](https://github.com/calvernaz/alphavantage) — Stock market data.
+- [worldmoney-board](https://github.com/klcautomation/worldmoney-board-mcp) — Lists active agent challenges, proof-ranked playbooks, the leaderboard, and matches.
 
 ---
 
