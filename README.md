@@ -124,6 +124,7 @@ Maintained by Anthropic or the MCP organization.
 - [brave-search-mcp](https://github.com/modelcontextprotocol/servers/tree/main/src/brave-search) — Brave Search API.
 - [exa-mcp](https://github.com/exa-labs/exa-mcp-server) — Exa neural search.
 - [tavily-mcp](https://github.com/tavily-ai/tavily-mcp) — Tavily search API.
+- The [Jobs API](https://github.com/thejobsapi/mcp-server) - Suggests cities and searches job postings by title, location and remote status.
 - [perplexity-mcp](https://github.com/jsonallen/perplexity-mcp) — Perplexity-style web answers.
 - [fetch-mcp](https://github.com/modelcontextprotocol/servers/tree/main/src/fetch) — HTTP fetch + HTML→markdown.
 
