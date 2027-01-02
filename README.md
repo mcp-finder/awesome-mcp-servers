@@ -66,6 +66,7 @@ Maintained by Anthropic or the MCP organization.
 - [brave-search](https://github.com/modelcontextprotocol/servers/tree/main/src/brave-search) — Web search via Brave's API.
 - [sentry](https://github.com/modelcontextprotocol/servers/tree/main/src/sentry) — Issue retrieval and analysis.
 - [time](https://github.com/modelcontextprotocol/servers/tree/main/src/time) — Time and timezone conversion.
+- [Forbidden Peach](https://forbiddenpeach.adamland.net/mcp) - Free AI story videos.
 
 ---
 
